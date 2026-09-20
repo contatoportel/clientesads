@@ -269,10 +269,7 @@ export function montarEmailVisual(corpo = '', opcoes = {}) {
 
   const imagemSrc = imagemCid ? `cid:${imagemCid}` : imagemUrl;
   const imagem = imagemSrc
-    ? `<tr><td style="padding:13px 22px;background:#001f33;border-bottom:3px solid #00d7df;color:#ffffff;font:700 14px/1.2 Arial,sans-serif;letter-spacing:1.8px;">${escapar(nomeEmpresa.toUpperCase())}</td></tr>`
-      + `<tr><td height="277" style="height:277px;background:#06324f;">`
-      + `<img src="${escapar(imagemSrc)}" alt="${escapar(nomeEmpresa)}" width="640" height="277" loading="eager" fetchpriority="high" style="display:block;width:100%;max-width:640px;height:auto;border:0;">`
-      + `</td></tr>`
+    ? `<tr><td><img src="${escapar(imagemSrc)}" alt="${escapar(nomeEmpresa)}" width="640" height="277" loading="eager" fetchpriority="high" style="display:block;width:100%;max-width:640px;height:auto;border:0;"></td></tr>`
     : '';
   const botao = ctaUrl && ctaTexto
     ? `<div style="margin:24px 0 8px;text-align:center;"><a href="${escapar(ctaUrl)}" style="display:inline-block;background:#00b8c8;color:#001b2d;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:7px;">${escapar(ctaTexto)}</a></div>`
